@@ -38,7 +38,8 @@ It never sends credentials and never calls the server's tools; it reads the prot
 8. Suggest next steps that fit:
    - fix and check again (the same URL within five minutes returns the recent result);
    - run the same check in CI after every deploy with the GitHub Action `protogrid-dev/check-action` (it needs a free API key from protogrid.dev);
-   - publish the server to the official MCP registry and claim it on protogrid.dev for monitoring and alerts.
+   - publish the server to the official MCP registry and claim it on protogrid.dev for monitoring and alerts;
+   - when the answer's `server` names a listed server, `get_quality` shows its score over time and `list_changes` its definition history.
 
 ## Rules
 
